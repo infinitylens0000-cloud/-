@@ -1,198 +1,76 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="mr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b1f4d">
-<meta name="description" content="अर्थ सेतू फायनान्शियल सोल्युशन्स — शासकीय योजना व सर्व बँकिंग कर्ज सुविधा">
-<title>अर्थ सेतू | फायनान्शियल सोल्युशन्स</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152f">
+<meta name="description" content="अर्थ सेतू फायनान्शियल सोल्युशन्स — Home Loan, LAP, Business Loan, Commercial Loan, Top-up आणि Balance Transfer साठी मार्गदर्शन व चौकशी.">
+<title>अर्थ सेतू | Financial Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0b1f4d;--blue:#123b86;--orange:#f26b21;--gold:#f4b41a;--green:#16834a;--bg:#f5f7fb;--text:#14213d;--muted:#667085;--card:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari","Nirmala UI",sans-serif;background:var(--bg);color:var(--text)}
-button,input,select,textarea{font:inherit}.top{background:var(--navy);color:#fff;text-align:center;padding:8px 12px;font-size:13px}.top b{color:#ffd66b}
-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e6e9ef;box-shadow:0 4px 18px #0000000d}
-.nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}.logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--navy),#174b9e);display:grid;place-items:center;color:#fff;font-weight:900;font-size:25px;border:3px solid var(--orange)}
-.brand strong{font-size:21px}.brand small{display:block;color:var(--orange);font-weight:700;font-size:11px}
-.navlinks{display:flex;gap:8px}.navlinks a{padding:9px 12px;border-radius:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:14px}.navlinks a:hover{background:#eef3ff}
-.menu{display:none;border:0;background:none;font-size:26px}
-.wrap{max-width:1120px;margin:auto;padding:0 18px}
-.hero{margin:18px auto 0;border-radius:24px;overflow:hidden;background:linear-gradient(120deg,#071a42,#174b9e 62%,#f26b21);color:#fff;min-height:360px;display:grid;grid-template-columns:1.25fr .75fr;position:relative}
-.hero:after{content:"";position:absolute;inset:auto -80px -120px auto;width:360px;height:360px;border-radius:50%;background:#ffffff16}
-.heroText{padding:48px 40px;position:relative;z-index:1}.eyebrow{display:inline-block;background:#ffffff18;border:1px solid #ffffff35;border-radius:999px;padding:7px 12px;font-weight:800;font-size:13px}
-h1{font-size:clamp(38px,6vw,68px);line-height:.98;margin:18px 0 12px}.hero h1 span{color:#ff9a52}.hero p{font-size:18px;line-height:1.55;max-width:650px;color:#edf3ff}
-.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:850;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--orange);color:#fff}.light{background:#fff;color:var(--navy)}.outline{background:transparent;border:1px solid #ffffff55;color:#fff}
-.heroVisual{display:flex;align-items:center;justify-content:center;padding:30px}.visualCard{width:min(330px,100%);background:#ffffff12;border:1px solid #ffffff2e;border-radius:24px;padding:20px;backdrop-filter:blur(7px)}.house{height:120px;border-radius:18px;background:linear-gradient(135deg,#fff,#dfeaff);display:grid;place-items:center;color:var(--navy);font-size:70px}.visualCard h3{margin:14px 0 5px}.visualCard p{margin:0;color:#e8efff;font-size:14px}
-section{padding:42px 0}.sectionTitle{text-align:center;margin-bottom:24px}.sectionTitle h2{margin:0;font-size:30px;color:var(--navy)}.sectionTitle p{margin:8px 0;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:var(--card);border:1px solid #e6e9ef;border-radius:18px;padding:18px;box-shadow:0 8px 25px #162b4d0a}.loanIcon{font-size:30px}.card h3{margin:10px 0 5px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.45}.card .btn{width:100%;margin-top:15px;background:#eef3ff;color:var(--navy);padding:10px}
-.strip{background:#fff;border:1px solid #e6e9ef;border-radius:18px;padding:18px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}.bank{font-weight:850;color:var(--navy);padding:9px 14px;border-radius:10px;background:#f7f9fc;border:1px solid #e8ebf0}
-.enquiry{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}.info{background:var(--navy);color:#fff;border-radius:22px;padding:30px}.info h2{font-size:30px;margin-top:0}.info p{color:#dbe5fb;line-height:1.6}.infoItem{display:flex;gap:12px;align-items:flex-start;margin:18px 0}.infoItem b{display:block}.infoItem span{color:#c8d5ef;font-size:14px}
-.form{background:#fff;border:1px solid #e6e9ef;border-radius:22px;padding:28px}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{margin-bottom:13px}.field label{display:block;font-weight:750;font-size:13px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #d8dde7;border-radius:11px;outline:none;background:#fff}.field input:focus,.field select:focus,.field textarea:focus{border-color:#4677d7;box-shadow:0 0 0 3px #4677d720}.full{grid-column:1/-1}.check{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--muted);margin:10px 0 15px}.check input{margin-top:3px}
-.loginBox{max-width:560px;margin:auto;background:#fff;border:1px solid #e6e9ef;border-radius:22px;padding:28px;box-shadow:0 10px 35px #00000008}.loginBox h2{margin-top:0;color:var(--navy)}.otpNote{font-size:12px;color:var(--muted);background:#f7f9fc;padding:10px;border-radius:10px;margin:12px 0}
-footer{background:#071a42;color:#dbe5fb;padding:32px 0;margin-top:20px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{color:#fff;font-size:20px}.foot p{margin:5px 0;font-size:13px}.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#18a957;color:#fff;border-radius:999px;padding:13px 18px;text-decoration:none;font-weight:850;box-shadow:0 10px 30px #0003}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#111827;color:#fff;padding:12px 18px;border-radius:10px;opacity:0;pointer-events:none;transition:.25s;z-index:50}.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-#qrModal{display:none;position:fixed;inset:0;background:#0008;z-index:60;align-items:center;justify-content:center;padding:20px}#qrModal.show{display:flex}.modal{background:#fff;border-radius:20px;padding:25px;max-width:420px;width:100%;text-align:center}.modal h3{margin-top:0;color:var(--navy)}#qrcode{display:flex;justify-content:center;margin:18px 0}.urlbox{font-size:12px;color:var(--muted);word-break:break-all;background:#f6f7f9;padding:8px;border-radius:8px}
-@media(max-width:820px){.navlinks{display:none}.menu{display:block}.hero{grid-template-columns:1fr}.heroVisual{display:none}.grid{grid-template-columns:repeat(2,1fr)}.enquiry{grid-template-columns:1fr}.foot{flex-direction:column;align-items:flex-start}}
-@media(max-width:520px){.heroText{padding:34px 22px}.grid{grid-template-columns:1fr}.formGrid{grid-template-columns:1fr}.full{grid-column:auto}.brand strong{font-size:18px}.wa{right:12px;bottom:12px}.nav{padding:9px 12px}}
+:root{--navy:#07152f;--navy2:#102b58;--blue:#174b91;--gold:#e9b64c;--orange:#ef762c;--ink:#17243a;--muted:#64748b;--paper:#f5f7fb;--white:#fff;--line:#e5eaf2;--green:#159b62;--shadow:0 18px 55px rgba(7,21,47,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Hind Vadodara",Manrope,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}a{text-decoration:none;color:inherit}.topbar{background:#061126;color:#eaf0ff;padding:8px 5%;font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.topbar b{color:var(--gold)}header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px}.logo{width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,var(--navy2),#0b3670);border:3px solid var(--orange);display:grid;place-items:center;color:white;font-size:31px;font-weight:800;box-shadow:0 5px 15px #07152f24}.brandname{font-size:25px;font-weight:800;color:var(--navy);line-height:1.1}.brandname small{display:block;color:var(--orange);font-size:14px;font-weight:700;margin-top:4px}.navlinks{display:flex;gap:22px;align-items:center;font-size:15px;font-weight:600}.navlinks a:hover{color:var(--orange)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 19px;font:700 15px "Hind Vadodara",sans-serif;cursor:pointer;transition:.2s}.navcta,.btn-primary{background:linear-gradient(135deg,var(--orange),#f39a38);color:white;box-shadow:0 8px 20px #ef762c38}.btn-dark{background:var(--navy);color:#fff}.btn-outline{border:1px solid #ffffff70;color:white;background:#ffffff12}.btn-light{background:white;color:var(--navy)}.btn:hover,.navcta:hover{transform:translateY(-2px);filter:brightness(1.04)}.menu{display:none;background:none;border:0;font-size:28px;color:var(--navy)}
+.hero{max-width:1180px;margin:28px auto 0;padding:0 22px}.hero-inner{position:relative;overflow:hidden;border-radius:30px;background:radial-gradient(circle at 85% 15%,#245b9e 0,transparent 36%),linear-gradient(125deg,#07152f 0%,#10356d 65%,#1a4b7a 100%);color:white;padding:62px 6%;box-shadow:var(--shadow);min-height:490px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:28px}.hero-inner:before{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-100px;bottom:-240px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}.eyebrow{display:inline-flex;border:1px solid #ffffff40;background:#ffffff12;border-radius:30px;padding:7px 16px;color:#f8d98e;font-weight:700;font-size:14px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.12;margin:18px 0 10px;font-weight:800}.hero h1 span{color:#ff9a55}.hero h2{font-size:clamp(22px,3vw,32px);margin:0 0 16px}.hero p{font-size:19px;color:#e3eaf7;max-width:650px;margin:0 0 25px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-art{position:relative;z-index:1;justify-self:center;width:min(100%,300px);aspect-ratio:1;border-radius:32px;background:linear-gradient(145deg,#ffffff20,#ffffff08);border:1px solid #ffffff40;display:grid;place-items:center;box-shadow:inset 0 0 45px #ffffff12}.hero-art .rupee{font:800 145px Manrope;color:#f6c65e;text-shadow:0 12px 30px #0005}.hero-art .orbit{position:absolute;border:1px solid #ffffff55;border-radius:50%;inset:24px}.hero-art .orbit:after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;background:var(--orange);top:23px;right:40px;box-shadow:0 0 20px var(--orange)}
+.trust{max-width:1120px;margin:18px auto 0;padding:0 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.trust div{background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px;text-align:center;font-weight:700;color:var(--navy)}.trust span{color:var(--orange);font-size:20px;margin-right:7px}
+section.content{max-width:1180px;margin:78px auto;padding:0 22px}.section-head{text-align:center;max-width:700px;margin:0 auto 32px}.kicker{color:var(--orange);font-weight:800;letter-spacing:.4px}.section-head h2{font-size:clamp(29px,4vw,42px);line-height:1.2;color:var(--navy);margin:7px 0 10px}.section-head p{color:var(--muted);margin:0}.loan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.loan-card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 28px #07152f08;transition:.2s;display:flex;flex-direction:column;min-height:230px}.loan-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e9b64c}.loan-icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:#fff3e8;color:#d96824;font-size:27px;margin-bottom:14px}.loan-card h3{font-size:22px;color:var(--navy);margin:0 0 7px}.loan-card p{color:var(--muted);margin:0 0 17px;flex:1}.loan-card a{color:#d96824;font-weight:800}
+.feature-band{background:linear-gradient(120deg,#0a1b39,#123e79);color:white;padding:42px;border-radius:26px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}.feature-band h2{font-size:32px;margin:0 0 10px}.feature-band p{color:#dce7f8;margin:0}.feature-points{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature-points div{padding:12px;border-radius:12px;background:#ffffff12;border:1px solid #ffffff20;font-weight:600}
+.enquiry-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.contact-panel,.form-panel,.qr-panel{background:white;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 8px 28px #07152f08}.contact-panel{background:linear-gradient(145deg,#0a1b39,#123e79);color:white}.contact-panel h2{font-size:30px;margin:0 0 10px}.contact-panel p{color:#dbe6f7}.contact-item{display:flex;gap:12px;align-items:center;margin:18px 0;font-weight:700}.contact-item i{font-style:normal;background:#ffffff18;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px}.form-panel h3,.qr-panel h3{color:var(--navy);font-size:24px;margin:0 0 14px}.field{margin:12px 0}.field label{display:block;font-weight:700;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #dbe2ec;border-radius:11px;font:16px "Hind Vadodara",sans-serif;background:#fbfcfe;color:var(--ink)}.field textarea{min-height:85px;resize:vertical}.form-panel .btn{width:100%;margin-top:8px}.qr-row{display:grid;grid-template-columns:1fr 1fr;gap:24px}.qr-panel{text-align:center}.qr-panel p{color:var(--muted)}#qrcode{display:flex;justify-content:center;align-items:center;min-height:190px;margin:10px auto}#qrcode img,#qrcode canvas{max-width:100%;height:auto!important;border:8px solid white;box-shadow:0 3px 18px #07152f16}.scanner-box{min-height:190px;border:1px dashed #b9c5d6;border-radius:15px;display:grid;place-items:center;padding:12px;color:var(--muted);overflow:hidden}#reader{width:100%;max-width:360px;margin:auto}#scanResult{font-size:14px;overflow-wrap:anywhere;margin-top:10px}
+footer{background:#061126;color:#dce5f5;padding:36px 22px;margin-top:80px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer-brand{font-size:24px;font-weight:800;color:white}.footer-inner p{color:#aebbd0;margin:7px 0}.disclaimer{max-width:1180px;margin:20px auto 0;padding-top:17px;border-top:1px solid #ffffff20;color:#9eabc0;font-size:12px}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#16a765;color:#fff;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:0 8px 25px #0003}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:18px 24px;box-shadow:0 12px 20px #07152f18;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.menu{display:block}.navcta{display:none}.hero-inner{grid-template-columns:1fr;padding:42px 7%;min-height:auto}.hero-art{width:190px;grid-row:1}.hero-art .rupee{font-size:95px}.hero h1{font-size:44px}.hero p{font-size:17px}.loan-grid{grid-template-columns:repeat(2,1fr)}.feature-band{grid-template-columns:1fr;padding:28px}.enquiry-wrap,.qr-row{grid-template-columns:1fr}.trust{grid-template-columns:1fr}.hero{margin-top:15px}section.content{margin:58px auto}}
+@media(max-width:520px){.topbar{justify-content:center;text-align:center}.nav{padding:10px 16px}.logo{width:48px;height:48px}.brandname{font-size:22px}.loan-grid{grid-template-columns:1fr}.hero-inner{border-radius:22px}.hero h1{font-size:40px}.hero h2{font-size:23px}.hero-actions .btn{width:100%}.feature-points{grid-template-columns:1fr}.contact-panel,.form-panel,.qr-panel{padding:22px}.float-wa{right:12px;bottom:12px}}
 </style>
 </head>
 <body>
-<div class="top">📞 थेट संपर्क: <b>7875661468</b> • तुमच्या स्वप्नांना आर्थिक बळ</div>
-
-<header>
-  <div class="nav">
-    <a class="brand" href="#home" aria-label="अर्थ सेतू">
-      <div class="logo">₹</div><div><strong>अर्थ सेतू</strong><small>फायनान्शियल सोल्युशन्स</small></div>
-    </a>
-    <nav class="navlinks">
-      <a href="#home">मुख्यपृष्ठ</a><a href="#loans">कर्ज सुविधा</a><a href="#enquiry">Enquiry</a><a href="#contact">संपर्क</a>
-    </nav>
-    <button class="menu" onclick="document.querySelector('.navlinks').style.display=document.querySelector('.navlinks').style.display==='flex'?'none':'flex'">☰</button>
-  </div>
-</header>
-
-<main class="wrap" id="home">
-<section class="hero">
-  <div class="heroText">
-    <span class="eyebrow">विश्वास • योग्य मार्गदर्शन • आर्थिक समाधान</span>
-    <h1>अर्थ <span>सेतू</span></h1>
-    <h2 style="margin:0;font-size:25px">फायनान्शियल सोल्युशन्स</h2>
-    <p>शासकीय योजना आणि विविध बँकिंग कर्जांसाठी योग्य पर्याय, अर्ज प्रक्रिया आणि मार्गदर्शन — एका ठिकाणी.</p>
-    <div class="actions">
-      <a class="btn primary" href="#enquiry">📝 कर्जासाठी Enquiry</a>
-      <a class="btn light" href="tel:+917875661468">📞 Call करा</a>
-      <a class="btn outline" href="https://wa.me/917875661468?text=नमस्कार%20अर्थ%20सेतू,%20मला%20कर्जाबाबत%20माहिती%20हवी%20आहे." target="_blank">💬 WhatsApp</a>
-      <button class="btn outline" onclick="openQR()">▣ QR Code</button>
-    </div>
-  </div>
-  <div class="heroVisual">
-    <div class="visualCard">
-      <div class="house">⌂</div>
-      <h3>घर • व्यवसाय • उद्योग</h3>
-      <p>तुमच्या गरजेनुसार योग्य कर्ज पर्याय शोधण्यासाठी Enquiry करा.</p>
-    </div>
-  </div>
-</section>
-
-<section id="loans">
-  <div class="sectionTitle"><h2>आमच्या कर्ज सुविधा</h2><p>तुमच्या गरजेनुसार उपलब्ध विविध Loan Products</p></div>
-  <div class="grid">
-    <div class="card"><div class="loanIcon">🏛️</div><h3>शासकीय योजना कर्ज</h3><p>उपलब्ध शासकीय योजना व पात्रतेनुसार कर्ज मार्गदर्शन.</p><button class="btn" onclick="selectLoan('शासकीय योजना कर्ज')">Enquiry करा</button></div>
-    <div class="card"><div class="loanIcon">💼</div><h3>व्यवसाय कर्ज</h3><p>व्यवसाय सुरू/वाढवण्यासाठी विविध कर्ज पर्याय.</p><button class="btn" onclick="selectLoan('व्यवसाय कर्ज')">Enquiry करा</button></div>
-    <div class="card"><div class="loanIcon">🏠</div><h3>गृह कर्ज</h3><p>घर खरेदी, बांधकाम किंवा संबंधित गरजांसाठी.</p><button class="btn" onclick="selectLoan('गृह कर्ज')">Enquiry करा</button></div>
-    <div class="card"><div class="loanIcon">🏢</div><h3>मालमत्तेवर कर्ज (LAP)</h3><p>मालमत्तेच्या तारणावर उपलब्ध कर्ज पर्याय.</p><button class="btn" onclick="selectLoan('मालमत्तेवर कर्ज (LAP)')">Enquiry करा</button></div>
-    <div class="card"><div class="loanIcon">👤</div><h3>वैयक्तिक कर्ज</h3><p>वैयक्तिक आर्थिक गरजांसाठी कर्ज सुविधा.</p><button class="btn" onclick="selectLoan('वैयक्तिक कर्ज')">Enquiry करा</button></div>
-    <div class="card"><div class="loanIcon">🚗</div><h3>कार कर्ज</h3><p>नवीन किंवा वापरलेल्या वाहनासाठी उपलब्ध पर्याय.</p><button class="btn" onclick="selectLoan('कार कर्ज')">Enquiry करा</button></div>
-    <div class="card"><div class="loanIcon">🚜</div><h3>ट्रॅक्टर कर्ज</h3><p>शेतकरी व कृषी गरजांसाठी ट्रॅक्टर फायनान्स पर्याय.</p><button class="btn" onclick="selectLoan('ट्रॅक्टर कर्ज')">Enquiry करा</button></div>
-    <div class="card"><div class="loanIcon">➕</div><h3>इतर बँकिंग कर्ज</h3><p>तुमच्या गरजेनुसार इतर Loan Products साठी चौकशी.</p><button class="btn" onclick="selectLoan('इतर बँकिंग कर्ज')">Enquiry करा</button></div>
-  </div>
-</section>
-
-<section>
-  <div class="sectionTitle"><h2>आमचे प्रमुख बँकिंग पार्टनर</h2><p>अंतिम कर्ज मंजुरी संबंधित बँक/संस्थेच्या पात्रतेनुसार राहील.</p></div>
-  <div class="strip">
-    <span class="bank">SBI</span><span class="bank">Bank of Baroda</span><span class="bank">Bank of Maharashtra</span><span class="bank">Aditya Birla Capital</span><span class="bank">ICICI Bank</span><span class="bank">इतर बँका</span>
-  </div>
-</section>
-
-<section id="enquiry">
-  <div class="sectionTitle"><h2>कर्जासाठी Enquiry</h2><p>फॉर्म भरा; माहिती थेट WhatsApp वर पाठवता येईल.</p></div>
-  <div class="enquiry">
-    <div class="info">
-      <h2>अर्थ सेतू</h2>
-      <p>तुमच्या गरजेनुसार योग्य कर्ज पर्याय समजून घेण्यासाठी प्राथमिक माहिती द्या.</p>
-      <div class="infoItem"><div>✓</div><div><b>सोपे मार्गदर्शन</b><span>कर्ज प्रकार व प्राथमिक पात्रतेबाबत माहिती.</span></div></div>
-      <div class="infoItem"><div>✓</div><div><b>विविध कर्ज पर्याय</b><span>Government Scheme ते Banking Loans.</span></div></div>
-      <div class="infoItem"><div>✓</div><div><b>थेट संपर्क</b><span>Deepak Wagh • 7875661468</span></div></div>
-    </div>
-    <form class="form" onsubmit="submitEnquiry(event)">
-      <div class="formGrid">
-        <div class="field"><label>तुमचे नाव *</label><input id="name" required placeholder="उदा. राहुल पाटील"></div>
-        <div class="field"><label>मोबाईल नंबर *</label><input id="mobile" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकी नंबर"></div>
-        <div class="field"><label>कर्जाचा प्रकार *</label><select id="loan" required><option value="">निवडा</option><option>शासकीय योजना कर्ज</option><option>व्यवसाय कर्ज</option><option>गृह कर्ज</option><option>मालमत्तेवर कर्ज (LAP)</option><option>वैयक्तिक कर्ज</option><option>कार कर्ज</option><option>ट्रॅक्टर कर्ज</option><option>इतर बँकिंग कर्ज</option></select></div>
-        <div class="field"><label>अंदाजे कर्ज रक्कम</label><select id="amount"><option>निवडा</option><option>₹1 लाखपर्यंत</option><option>₹1–5 लाख</option><option>₹5–10 लाख</option><option>₹10–25 लाख</option><option>₹25 लाख+</option></select></div>
-        <div class="field full"><label>शहर / जिल्हा</label><input id="city" placeholder="उदा. धुळे"></div>
-        <div class="field full"><label>अतिरिक्त माहिती</label><textarea id="note" rows="3" placeholder="तुमची गरज थोडक्यात लिहा"></textarea></div>
-      </div>
-      <label class="check"><input type="checkbox" required> मी दिलेली माहिती कर्ज enquiry साठी संपर्क करण्यास वापरण्यास सहमत आहे.</label>
-      <button class="btn primary" style="width:100%" type="submit">💬 WhatsApp वर Enquiry पाठवा</button>
-    </form>
-  </div>
-</section>
-
-<section id="login">
-  <div class="sectionTitle"><h2>ग्राहक Login</h2><p>QR scan केल्यानंतर ग्राहक मोबाइल नंबरने प्रवेश करू शकतो.</p></div>
-  <div class="loginBox">
-    <h2>मोबाईल नंबर</h2>
-    <div class="otpNote">ही demo आवृत्ती OTP न पाठवता नंबर स्थानिकरित्या सेव्ह करते. खऱ्या OTP login साठी SMS/OTP backend जोडावा लागेल.</div>
-    <div class="field"><label>10 अंकी मोबाइल नंबर</label><input id="loginMobile" inputmode="numeric" maxlength="10" placeholder="9876543210"></div>
-    <button class="btn primary" style="width:100%" onclick="login()">प्रवेश करा</button>
-    <p id="welcome" style="color:var(--green);font-weight:800"></p>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="sectionTitle"><h2>संपर्क</h2><p>अर्थ सेतू फायनान्शियल सोल्युशन्स</p></div>
-  <div class="strip">
-    <strong>Deepak Wagh</strong><span>📞 7875661468</span>
-    <a class="btn primary" href="https://wa.me/917875661468?text=नमस्कार%20अर्थ%20सेतू,%20मला%20कर्जाबाबत%20माहिती%20हवी%20आहे." target="_blank">WhatsApp करा</a>
-    <button class="btn" onclick="openQR()">QR Code दाखवा</button>
-  </div>
-</section>
+<div class="topbar"><span>✦ विश्वास • योग्य मार्गदर्शन • आर्थिक समाधान</span><span>☎ थेट संपर्क: <b>9607373736</b></span></div>
+<header><nav class="nav">
+<a class="brand" href="#home"><div class="logo">₹</div><div class="brandname">अर्थ सेतू<small>फायनान्शियल सोल्युशन्स</small><small style="color:#64748b;font-size:12px">Pankaj Wagh</small></div></a>
+<div class="navlinks" id="navlinks"><a href="#home">मुख्यपृष्ठ</a><a href="#loans">कर्ज सुविधा</a><a href="#about">आमच्याबद्दल</a><a href="#enquiry">Enquiry</a><a href="#qr">QR सुविधा</a></div>
+<a class="navcta" href="#enquiry">📝 चौकशी करा</a><button class="menu" aria-label="मेनू" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+</nav></header>
+<main id="home">
+<div class="hero"><div class="hero-inner">
+<div><span class="eyebrow">विश्वास • योग्य मार्गदर्शन • आर्थिक समाधान</span><h1>अर्थ <span>सेतू</span></h1><h2>फायनान्शियल सोल्युशन्स</h2><p>तुमच्या घराच्या, व्यवसायाच्या आणि आर्थिक गरजांसाठी विविध कर्ज पर्यायांची माहिती, योग्य मार्गदर्शन आणि Enquiry — एका ठिकाणी.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#enquiry">📝 कर्जासाठी Enquiry</a><a class="btn btn-light" href="tel:9607373736">📞 Call करा</a><a class="btn btn-outline" href="https://wa.me/919607373736?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BE%E0%A4%AC%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A4%B2%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80.">💬 WhatsApp</a></div></div>
+<div class="hero-art" aria-label="अर्थ सेतू आर्थिक सेवा चिन्ह"><div class="orbit"></div><div class="rupee">₹</div></div>
+</div></div>
+<div class="trust"><div><span>✓</span> सोपे मार्गदर्शन</div><div><span>✓</span> विविध कर्ज पर्याय</div><div><span>✓</span> जलद Enquiry संपर्क</div></div>
+<section class="content" id="loans"><div class="section-head"><div class="kicker">OUR LOAN SERVICES</div><h2>तुमच्यासाठी योग्य कर्ज पर्याय</h2><p>तुमच्या गरजेनुसार उपलब्ध पर्याय समजून घ्या. अधिक माहितीसाठी Enquiry करा.</p></div>
+<div class="loan-grid">
+<article class="loan-card"><div class="loan-icon">🏠</div><h3>Home Loan</h3><p>नवीन घर खरेदी, बांधकाम किंवा घराशी संबंधित आर्थिक गरजांसाठी.</p><a href="#enquiry" onclick="pickLoan('Home Loan')">अधिक माहिती / Enquiry →</a></article>
+<article class="loan-card"><div class="loan-icon">🏢</div><h3>Loan Against Property (LAP)</h3><p>मालमत्तेच्या तारणावर उपलब्ध कर्ज पर्यायांची माहिती.</p><a href="#enquiry" onclick="pickLoan('Loan Against Property (LAP)')">अधिक माहिती / Enquiry →</a></article>
+<article class="loan-card"><div class="loan-icon">💼</div><h3>Business Loan</h3><p>व्यवसाय विस्तार, खेळते भांडवल आणि व्यावसायिक गरजांसाठी.</p><a href="#enquiry" onclick="pickLoan('Business Loan')">अधिक माहिती / Enquiry →</a></article>
+<article class="loan-card"><div class="loan-icon">🏬</div><h3>Commercial Loan</h3><p>व्यावसायिक जागा किंवा Commercial Property संबंधित कर्ज पर्याय.</p><a href="#enquiry" onclick="pickLoan('Commercial Loan')">अधिक माहिती / Enquiry →</a></article>
+<article class="loan-card"><div class="loan-icon">➕</div><h3>Top-up Loan</h3><p>विद्यमान गृहकर्जावर पात्रतेनुसार अतिरिक्त कर्जाचा पर्याय.</p><a href="#enquiry" onclick="pickLoan('Top-up Loan')">अधिक माहिती / Enquiry →</a></article>
+<article class="loan-card"><div class="loan-icon">🔁</div><h3>Balance Transfer</h3><p>विद्यमान कर्ज दुसऱ्या वित्तसंस्थेत हस्तांतरित करण्याच्या पर्यायांची माहिती.</p><a href="#enquiry" onclick="pickLoan('Balance Transfer')">अधिक माहिती / Enquiry →</a></article>
+</div></section>
+<section class="content" id="about"><div class="feature-band"><div><div class="kicker" style="color:#f6c65e">ARTH SETU FINANCIAL SOLUTIONS</div><h2>तुमच्या आर्थिक प्रवासात योग्य मार्गदर्शन</h2><p>कर्जाचे पर्याय समजून घेणे, आवश्यक माहिती जाणून घेणे आणि चौकशी करणे सोपे व्हावे हा आमचा प्रयत्न आहे. प्रत्येक अर्जाची मंजुरी संबंधित बँक किंवा वित्तसंस्थेच्या नियमांनुसार आणि पात्रतेनुसार ठरते.</p></div><div class="feature-points"><div>🔎 पर्यायांची माहिती</div><div>🤝 मार्गदर्शन</div><div>📲 सोपी चौकशी</div><div>🔐 माहितीची काळजी</div></div></div></section>
+<section class="content" id="enquiry"><div class="section-head"><div class="kicker">GET IN TOUCH</div><h2>कर्जासाठी चौकशी करा</h2><p>खालील माहिती भरा. WhatsApp वर तुमचा Enquiry संदेश तयार होईल.</p></div>
+<div class="enquiry-wrap"><div class="contact-panel"><h2>चला, बोलूया!</h2><p>तुमच्या गरजेनुसार कर्ज पर्यायांबद्दल प्राथमिक माहिती मिळवण्यासाठी संपर्क करा.</p><div class="contact-item"><i>📞</i><span>9607373736</span></div><div class="contact-item"><i>💬</i><span>WhatsApp Enquiry उपलब्ध</span></div><a class="btn btn-light" href="tel:9607373736">आत्ताच Call करा</a> <a class="btn btn-outline" href="https://wa.me/919607373736">WhatsApp करा</a></div>
+<form class="form-panel" onsubmit="sendEnquiry(event)"><h3>Enquiry Form</h3>
+<div class="field"><label for="name">तुमचे नाव *</label><input id="name" required placeholder="पूर्ण नाव"></div>
+<div class="field"><label for="phone">मोबाईल नंबर *</label><input id="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकी मोबाईल नंबर"></div>
+<div class="field"><label for="loan">कर्जाचा प्रकार *</label><select id="loan" required><option value="">कर्ज प्रकार निवडा</option><option>Home Loan</option><option>Loan Against Property (LAP)</option><option>Business Loan</option><option>Commercial Loan</option><option>Top-up Loan</option><option>Balance Transfer</option></select></div>
+<div class="field"><label for="city">शहर / जिल्हा</label><input id="city" placeholder="उदा. धुळे"></div>
+<div class="field"><label for="message">अधिक माहिती (ऐच्छिक)</label><textarea id="message" placeholder="तुमची गरज थोडक्यात लिहा"></textarea></div>
+<button class="btn btn-primary" type="submit">WhatsApp वर Enquiry पाठवा →</button></form></div></section>
+<section class="content" id="qr"><div class="section-head"><div class="kicker">SCAN & CONNECT</div><h2>QR Code आणि QR Scanner</h2><p>वेबसाइटचा QR Code शेअर करा किंवा दुसरा QR Code स्कॅन करा.</p></div>
+<div class="qr-row"><div class="qr-panel"><h3>अर्थ सेतू Website QR</h3><p>हा QR Code स्कॅन करून वेबसाइट उघडा.</p><div id="qrcode"></div><button class="btn btn-dark" onclick="downloadQR()">⬇ QR Code Download</button></div>
+<div class="qr-panel"><h3>QR Scanner</h3><p>कॅमेरा वापरून QR Code स्कॅन करा. कॅमेरा परवानगी आवश्यक आहे.</p><div class="scanner-box"><div id="reader">Scanner सुरू करण्यासाठी खालील बटण दाबा.</div></div><button class="btn btn-primary" style="margin-top:12px" id="startScan" onclick="startScanner()">📷 Scanner सुरू करा</button><button class="btn btn-dark" style="margin-top:12px;display:none" id="stopScan" onclick="stopScanner()">Scanner बंद करा</button><div id="scanResult"></div></div></div></section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <div><strong>अर्थ सेतू फायनान्शियल सोल्युशन्स</strong><p>योग्य कर्ज • योग्य मार्गदर्शन • विश्वासाची सेवा</p></div>
-    <div><p>कर्ज मंजुरी संबंधित बँक/वित्तीय संस्थेच्या नियम, पात्रता व कागदपत्रांवर अवलंबून आहे.</p></div>
-  </div>
-</footer>
-
-<a class="wa" href="https://wa.me/917875661468?text=नमस्कार%20अर्थ%20सेतू,%20मला%20कर्जाबाबत%20माहिती%20हवी%20आहे." target="_blank">💬 WhatsApp</a>
-<div id="toast" class="toast"></div>
-
-<div id="qrModal">
-  <div class="modal">
-    <h3>अर्थ सेतू QR Code</h3>
-    <p>ही QR लिंक तुमच्या deployed web-app च्या सध्याच्या पत्त्यावर तयार होते.</p>
-    <div id="qrcode"></div>
-    <div class="urlbox" id="currentUrl"></div>
-    <div class="actions" style="justify-content:center">
-      <button class="btn primary" onclick="copyUrl()">लिंक Copy करा</button>
-      <button class="btn" onclick="closeQR()">बंद करा</button>
-    </div>
-  </div>
-</div>
-
-<script>
-const WA="917875661468";
-function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2600)}
-function selectLoan(v){document.getElementById('loan').value=v;document.getElementById('enquiry').scrollIntoView({behavior:'smooth',block:'start'});toast(v+' निवडले आहे');}
-function submitEnquiry(e){
- e.preventDefault();
- const data={name:document.getElementById('name').value.trim(),mobile:document.getElementById('mobile').value.trim(),loan:document.getElementById('loan').value,amount:document.getElementById('amount').value,city:document.getElementById('city').value.trim(),note:document.getElementById('note').value.trim()};
- const msg=`नमस्कार अर्थ सेतू,%0A%0A*नवीन Loan Enquiry*%0Aनाव: ${encodeURIComponent(data.name)}%0Aमोबाईल: ${encodeURIComponent(data.mobile)}%0Aकर्ज प्रकार: ${encodeURIComponent(data.loan)}%0Aअंदाजे रक्कम: ${encodeURIComponent(data.amount)}%0Aशहर/जिल्हा: ${encodeURIComponent(data.city||'दिलेली नाही')}%0Aअतिरिक्त माहिती: ${encodeURIComponent(data.note||'नाही')}%0A%0Aकृपया माझ्याशी संपर्क करा.`;
- localStorage.setItem('arthSetuLastEnquiry',JSON.stringify(data));
- window.open(`https://wa.me/${WA}?text=${msg}`,'_blank');
- toast('WhatsApp उघडत आहे…');
-}
-function login(){
- const n=document.getElementById('loginMobile').value.trim();
- if(!/^\d{10}$/.test(n)){toast('कृपया योग्य 10 अंकी नंबर टाका');return}
- localStorage.setItem('arthSetuUser',n);
- document.getElementById('welcome').textContent='✓ Login यशस्वी — '+n;
- toast('Welcome to अर्थ सेतू');
-}
-function openQR(){
- document.getElementById('qrModal').classList.add('show');
- document.getElementById('currentUrl').textContent=location.href;
- const q=document.getElementById('qrcode');q.innerHTML='';
- if(window.QRCode){new QRCode(q,{text:location.href,width:190,height:190,correctLevel:QRCode.CorrectLevel.H});}
- else {q.innerHTML='<p style="color:#b42318">QR library load झाली नाही. Internet सुरू करून पुन्हा प्रयत्न करा.</p>'}
-}
-function closeQR(){document.getElementById('qrModal').classList.remove('show')}
-function copyUrl(){navigator.clipboard?.writeText(location.href);toast('App link copy झाली');}
-</script>
+<footer><div class="footer-inner"><div><div class="footer-brand">अर्थ सेतू</div><p>फायनान्शियल सोल्युशन्स</p><p><b style="color:#f6c65e">Pankaj Wagh</b></p><p>विश्वास • योग्य मार्गदर्शन • आर्थिक समाधान</p></div><div><b>संपर्क</b><p>☎ 9607373736</p><p><a href="https://wa.me/919607373736">WhatsApp वर संपर्क करा</a></p></div><div><b>कर्ज सुविधा</b><p>Home Loan • LAP • Business Loan</p><p>Commercial Loan • Top-up • Balance Transfer</p></div></div><div class="disclaimer">Disclaimer: ही वेबसाइट माहिती व चौकशीसाठी आहे. कर्जाची पात्रता, व्याजदर, अटी आणि अंतिम मंजुरी संबंधित बँक/वित्तसंस्थेच्या धोरणांवर व कागदपत्रांच्या पडताळणीवर अवलंबून असते. कर्ज मंजुरीची हमी दिलेली नाही.</div></footer>
+<a class="float-wa" href="https://wa.me/919607373736?text=Namaskar%2C%20mala%20loan%20baddal%20mahiti%20havi." aria-label="WhatsApp">● WhatsApp</a>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-</body>
-</html>
+<script src="https://unpkg.com/html5-qrcode"></script>
+<script>
+const siteUrl=window.location.href;
+if(window.QRCode){new QRCode(document.getElementById("qrcode"),{text:siteUrl,width:180,height:180,colorDark:"#07152f",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H});}
+function downloadQR(){const box=document.getElementById("qrcode");const img=box.querySelector("img");const canvas=box.querySelector("canvas");let url=img?img.src:(canvas?canvas.toDataURL("image/png"):null);if(!url){alert("QR Code लोड होत आहे. थोड्या वेळाने पुन्हा प्रयत्न करा.");return;}const a=document.createElement("a");a.href=url;a.download="arth-setu-website-qr.png";a.click();}
+function pickLoan(v){document.getElementById("loan").value=v;}
+function sendEnquiry(e){e.preventDefault();const name=document.getElementById("name").value.trim(),phone=document.getElementById("phone").value.trim(),loan=document.getElementById("loan").value,city=document.getElementById("city").value.trim(),msg=document.getElementById("message").value.trim();const body=`नमस्कार अर्थ सेतू,%0Aमला कर्जाबद्दल माहिती हवी आहे.%0Aनाव: ${encodeURIComponent(name)}%0Aमोबाईल: ${encodeURIComponent(phone)}%0Aकर्ज प्रकार: ${encodeURIComponent(loan)}%0Aशहर: ${encodeURIComponent(city)}%0Aअधिक माहिती: ${encodeURIComponent(msg)}`;window.open("https://wa.me/919607373736?text="+body,"_blank");}
+let scanner=null;async function startScanner(){if(!window.Html5Qrcode){document.getElementById("scanResult").textContent="Scanner library लोड झाली नाही. इंटरनेट तपासा.";return;}try{scanner=new Html5Qrcode("reader");await scanner.start({facingMode:"environment"},{fps:10,qrbox:{width:220,height:220}},decoded=>{document.getElementById("scanResult").innerHTML='स्कॅन यशस्वी: <a href="'+decoded.replace(/"/g,"&quot;")+'" target="_blank" rel="noopener">लिंक उघडा</a><br>'+decoded;stopScanner();},()=>{});document.getElementById("startScan").style.display="none";document.getElementById("stopScan").style.display="inline-flex";}catch(err){document.getElementById("scanResult").textContent="कॅमेरा सुरू झाला नाही. Browser camera permission द्या आणि HTTPS वापरा.";} }
+async function stopScanner(){if(scanner){try{await scanner.stop();scanner.clear();}catch(e){}scanner=null;}document.getElementById("startScan").style.display="inline-flex";document.getElementById("stopScan").style.display="none";}
+</script>
+</body></html>
